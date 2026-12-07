@@ -54,10 +54,10 @@
   <!-- Lenis smooth scroll -->
   <script src="https://unpkg.com/@studio-freight/lenis@1.0.42/bundled/lenis.min.js"></script>
 
-  <link rel="stylesheet" href="style.css?v=28"/>
+  <link rel="stylesheet" href="style.css?v=29"/>
   <!-- Prevent flash of wrong theme/lang -->
   <script>(function(){var t=localStorage.getItem('dr-usman-theme');document.documentElement.setAttribute('data-theme',t==='light'?'light':'dark');/* The URL decides the language, not localStorage: / is English, /ar/ is Arabic. Reading a stored choice here used to be harmless when both lived on one URL; with two it would render Arabic at the English URL and hand Google duplicate content. */var lang='en';document.documentElement.setAttribute('data-lang',lang);document.documentElement.setAttribute('dir',lang==='ar'?'rtl':'ltr');document.documentElement.setAttribute('lang',lang==='ar'?'ar':'en');})();</script>
-  <script src="translations.js?v=28"></script>
+  <script src="translations.js?v=29"></script>
 
   <script type="application/ld+json">
   {
@@ -545,7 +545,10 @@
     <button class="bna-filter"        data-filter="non-surgical" data-i18n="bna.fNonSurg">Non-Surgical</button>
   </div>
 
-    <!-- ADDING A RESULT to a procedure card:
+    <!-- THIS FILE IS THE SOURCE. index.html and en/index.html are generated
+       from it by `node build.js` — never edit those two directly.
+
+       ADDING A RESULT to a procedure card:
        1. Crop the pair to the card's shape — 19:11 in the left–right tier,
           5:2 in the up–down tier — with the subject aligned in both frames.
        2. Save as assets/bna/<slug>-<n>-before.jpg and -after.jpg.
@@ -1475,7 +1478,7 @@
   <span data-i18n="wa">Book Now</span>
 </a>
 
-<script src="script.js?v=28"></script>
+<script src="script.js?v=29"></script>
 
 <!-- Liquid Glass SVG Filter — DO NOT REMOVE -->
 <svg id="liquid-glass-filter" style="position:absolute;width:0;height:0;overflow:hidden;pointer-events:none;" aria-hidden="true">

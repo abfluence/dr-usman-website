@@ -1,6 +1,14 @@
 Options -Indexes
 RewriteEngine On
 
+# Arabic moved from /ar/ to the root when the site became Arabic-first.
+# /ar/ is in the submitted sitemap and may be linked, so it must keep
+# resolving — and Hostinger's git deploy leaves the old ar/index.html on
+# disk, so this redirect is what actually retires it.
+Redirect 301 /ar/index.html /
+Redirect 301 /ar/ /
+Redirect 301 /ar /
+
 # Route extensionless API calls to PHP files
 RewriteRule ^api/instagram$ /api/instagram.php [L,QSA]
 RewriteRule ^api/ig-image$  /api/ig-image.php  [L,QSA]

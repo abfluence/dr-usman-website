@@ -1,24 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Two URLs, one per language. Each declares the other via xhtml:link so
-     Google pairs them instead of treating them as duplicates. -->
+<!-- Arabic is the default and sits at the root; English is at /en/.
+     Each URL declares both so Google pairs them instead of reading them
+     as duplicates. The old /ar/ is 301'd to / in .htaccess. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://drusmanpk.com/</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://drusmanpk.com/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://drusmanpk.com/ar/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://drusmanpk.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://drusmanpk.com/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://drusmanpk.com/"/>
   </url>
   <url>
-    <loc>https://drusmanpk.com/ar/</loc>
-    <lastmod>2026-11-20</lastmod>
+    <loc>https://drusmanpk.com/en/</loc>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://drusmanpk.com/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://drusmanpk.com/ar/"/>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://drusmanpk.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://drusmanpk.com/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://drusmanpk.com/"/>
   </url>
 </urlset>

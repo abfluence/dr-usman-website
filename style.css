@@ -2799,3 +2799,31 @@ html.gal-open #cursor { z-index: 10001; }
 /* The language switch is an <a> to the other language's URL, not a button,
    so crawlers have a real route between /ar/ and /. Keep it visually identical. */
 a.lang-toggle, a.lang-toggle:hover { text-decoration: none; color: inherit; }
+
+/* --------------------------------
+   BEFORE & AFTER — awaiting real results
+   These cards used to show an AI stock image labelled "Before", which
+   reads as a real patient photo. They now say plainly that results are
+   on the way, with no slider to drag and nothing to mistake for a patient.
+-------------------------------- */
+.bna-card-soon { cursor: default; }
+.bna-stage-soon {
+  position: absolute; inset: 0;
+  display: flex; flex-direction: column;
+  align-items: center; justify-content: center; gap: 14px;
+  padding: 22px;
+  background:
+    radial-gradient(120% 100% at 50% 0%, rgba(201,169,110,.09) 0%, transparent 60%),
+    var(--black-2);
+  text-align: center;
+}
+.bna-soon-mark { width: 34px; height: 34px; color: var(--gold); opacity: .55; }
+.bna-soon-text {
+  font-family: var(--font-sans);
+  font-size: 12px; font-weight: 500; line-height: 1.6;
+  letter-spacing: .04em;
+  color: var(--white-60);
+  max-width: 24ch;
+}
+[data-lang="ar"] .bna-soon-text { font-family: var(--font-arabic); font-size: 14px; letter-spacing: 0; }
+.bna-card-soon:hover .bna-soon-mark { opacity: .85; transition: opacity .3s; }
